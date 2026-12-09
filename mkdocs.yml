@@ -46,6 +46,10 @@ extra_css:
 
 extra:
   generator: false
+  # shown in the footer; set by the CI pipeline, hidden when empty (local builds)
+  build:
+    number: !ENV [BUILD_NUMBER, '']
+    commit: !ENV [BUILD_COMMIT, '']
 
 markdown_extensions:
   - admonition
