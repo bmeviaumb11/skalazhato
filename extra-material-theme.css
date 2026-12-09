@@ -98,3 +98,12 @@ div.mermaid {
 	background-color: var(--md-default-bg-color);
 	cursor: zoom-out;
 }
+
+/* footer: copyright on the left, build info on the right (same line) */
+.md-copyright {
+	display: flex;
+	flex-grow: 1;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 0 1rem;
+}
