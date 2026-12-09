@@ -22,9 +22,13 @@ jobs:
       - name: Fix git safe.directory in container
         run: mkdir -p /home/runner/work/_temp/_github_home && printf "[safe]\n\tdirectory = /github/workspace" > /home/runner/work/_temp/_github_home/.gitconfig
 
+      - name: Set build info
+        run: echo "BUILD_NUMBER=$(TZ=Europe/Budapest date +%Y%m%d).${{ github.run_number }}" >> "$GITHUB_ENV"
+
       - name: Build docs
         uses: ./
         env:
+          BUILD_COMMIT: "${{ github.sha }}"
           GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}"
           IsRevisionDatePluginEnabled: "true"
           IsAuthorsPluginEnabled: "true"
