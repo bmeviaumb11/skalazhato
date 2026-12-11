@@ -8,19 +8,19 @@ Közvetlen link ezen tételsorra: https://bit.ly/skalazhatozv
 
 1. Konténerizáció jellemzői, összehasonlítva egyéb virtualizációs megoldásokkal.
 
-1. Docker mint konténerizációs platform jellemzői és alapvető működése. Infrastructure-as-Code elv és annak használata Dockerfile-okkal és konténer orchesztráción keresztül Docker Compose alapokon.
+1. Docker mint konténerizációs platform jellemzői és alapvető működése. Infrastructure-as-Code elv és annak használata Dockerfile-okkal és konténer orkesztráción keresztül Docker Compose alapokon.
 
-1. Kubernetes alapú konténer orchesztrációs platform jellemzői, alapvető felépítése és működése.
+1. Kubernetes alapú konténer orkesztrációs platform jellemzői, alapvető felépítése és működése.
 
 1. Kubernetes erőforrások konfigurációja parancssoros eszközökkel és IaC elven leírókkal és Helm chartokkal.
 
 1. API Gateway tervezési minta bemutatása és jelentősége mikroszolgáltatás architektúrában. API Gateway használata Kubernetes környezetben.
 
-1. Állapot- és adatkezelés általános jellemzői mikroszolgáltatások architektúrában. 
+1. Állapot- és adatkezelés általános jellemzői mikroszolgáltatás-architektúrában.
 
-1. CAP tétel, és annak kapcsán Enventual Consistency elv ismertetése. Saga tervezési minta bemutatása.
+1. CAP tétel, és annak kapcsán Eventual Consistency elv ismertetése. Saga tervezési minta bemutatása.
 
-1. Szolgáltatások közötti kommunikációs lehetőségek ismertetése. Aszinkron, esemény alapú kommunikációs megoldások részeletes ismertetése.
+1. Szolgáltatások közötti kommunikációs lehetőségek ismertetése. Aszinkron, eseményalapú kommunikációs megoldások részletes ismertetése.
 
 1. Hibatűrést megvalósító tervezési minták használata a kommunikációk során. Contract-First megközelítés a kommunikáció tervezése és implementációja során.
 
@@ -30,21 +30,21 @@ Közvetlen link ezen tételsorra: https://bit.ly/skalazhatozv
 
 1. Megfigyelhetőség eszköztárának általános bemutatása, majd azon belül az elosztott nyomkövetés részletes bemutatása az OpenTelemetry szabványon keresztül.
 
-1. Domain-Driven-Design alapú alkalmazás fejlesztési módszertan ismertetése, annak alapfogalmain keresztül. Event Storming folyamat és eseményvezérelt szemlélet használata a tervezés és implementáció során.
+1. Domain-Driven Design alapú alkalmazásfejlesztési módszertan ismertetése, annak alapfogalmain keresztül. Event Storming folyamat és eseményvezérelt szemlélet használata a tervezés és implementáció során.
 
-1. Event Sourcing tervezési minta ismertetése. Probléma bemutatása és a rá adott megoldás, illetve a megoldás előnyei hátrányai. 
+1. Event Sourcing tervezési minta ismertetése. Probléma bemutatása és a rá adott megoldás, illetve a megoldás előnyei, hátrányai.
 
-1. Rétegezett tervezési minták alkalmazása az implementáció során: többrétegű architektúra, vertical slices, clean architecture. Modular monolith tervezési el alkalmazása zöldmező alkalmazások fejlesztésénél. Mikrofrontend archiektúra jellemzői és alkalmazásterülete.
+1. Rétegezett tervezési minták alkalmazása az implementáció során: többrétegű architektúra, vertical slices, clean architecture. Modular monolith tervezési elv alkalmazása zöldmező alkalmazások fejlesztésénél. Mikrofrontend architektúra jellemzői és alkalmazásterülete.
 
 1. CQRS és Mediátor tervezési minták kombinált alkalmazásának bemutatása.
 
-1. Felhő alapú számítástechnika alaptulajdonságai, fő jellemzői. Fizikai kiépítése. Skálázás és rendelkezésre állás. Szolgáltatásmodellek.
+1. Felhőalapú számítástechnika alaptulajdonságai, fő jellemzői. Fizikai kiépítése. Skálázás és rendelkezésre állás. Szolgáltatásmodellek.
 
 1. Felhőszolgáltatók és szolgáltatásaik. Felhő előnyei, hátrányai.
 
-1. Azure alapszolgáltatások. Entra és Azure viszonya. Előfizetés és erőforrás létrehozás folyamata.
+1. Azure alapszolgáltatások. Entra és Azure viszonya. Előfizetés és erőforrás-létrehozás folyamata.
 
-1. Szerepkör alapú hozzáférés szabályozás Azure-ban (RBAC). Azure szerepkörök. Entra identitás típusok. 
+1. Szerepkör alapú hozzáférés-szabályozás Azure-ban (RBAC). Azure szerepkörök. Entra identitás típusok.
 
 1. Azure Resource Manager (ARM) hatókörök (scope). ARM felépítése, működése.
 
@@ -52,7 +52,7 @@ Közvetlen link ezen tételsorra: https://bit.ly/skalazhatozv
 
 1. Alapvető Azure erőforrásjellemzők és tipikus értékeik. Általános árazási megfontolások.
 
-1. Azure konténer alapú szolgáltatások. AKS fő jellemzői és felépítése. Árazása.
+1. Azure konténeralapú szolgáltatások. AKS fő jellemzői és felépítése. Árazása.
 
 1. AKS skálázási és autentikációs opciók. Adattárolás AKS-ben.
 
@@ -62,11 +62,11 @@ Közvetlen link ezen tételsorra: https://bit.ly/skalazhatozv
 
 1. Serverless alapelvek. Serverless kihívások. Serverless elveket követő szolgáltatások Azure-ban.
 
-1. Azure Functions fő jellemzői. Kötelezően kapcsolódó szolgáltatások. Hosting opciók. Felépítése kódban. 
+1. Azure Functions fő jellemzői. Kötelezően kapcsolódó szolgáltatások. Hosting opciók. Felépítése kódban.
 
 1. Azure Functions alapú architektúrák tipikus összetevői. Azure Functions skálázási modellek. Autentikációja. Árazása.
 
 1. Azure Functions orkesztrációs opciók. Durable Functions orkesztrációs mintái.
 
-!!! warning 
-    Ez a tételsor kifejezetten záróvizsgára készült, nem a tárgy szóbeli vizsgájához. 
+!!! warning
+    Ez a tételsor kifejezetten záróvizsgára készült, nem a tárgy szóbeli vizsgájához.
