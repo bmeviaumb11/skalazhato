@@ -4,7 +4,7 @@ Közvetlen link ezen tételsorra: https://bit.ly/skalazhatozv
 
 ## 2024. - 2026. ősz
 
-1. Mikroszolgáltatás architektúra jellemzői, összehasonlítva a monolitikus architektúrával. Előnyök és hártányok bemutatása technológiai, munkaszervezési és DevOps szempontból.
+1. Mikroszolgáltatás architektúra jellemzői, összehasonlítva a monolitikus architektúrával. Előnyök és hátrányok bemutatása technológiai, munkaszervezési és DevOps szempontból.
 
 1. Konténerizáció jellemzői, összehasonlítva egyéb virtualizációs megoldásokkal.
 
