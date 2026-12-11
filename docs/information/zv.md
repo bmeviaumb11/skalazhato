@@ -10,7 +10,7 @@ Közvetlen link ezen tételsorra: https://bit.ly/skalazhatozv
 
 1. Docker mint konténerizációs platform jellemzői és alapvető működése. Infrastructure-as-Code elv és annak használata Dockerfile-okkal és konténer orkesztráción keresztül Docker Compose alapokon.
 
-1. Kubernetes alapú konténer orkesztrációs platform jellemzői, alapvető felépítése és működése.
+1. Kubernetes-alapú konténer orkesztrációs platform jellemzői, alapvető felépítése és működése.
 
 1. Kubernetes erőforrások konfigurációja parancssoros eszközökkel és IaC elven leírókkal és Helm chartokkal.
 
@@ -44,7 +44,7 @@ Közvetlen link ezen tételsorra: https://bit.ly/skalazhatozv
 
 1. Azure alapszolgáltatások. Entra és Azure viszonya. Előfizetés és erőforrás-létrehozás folyamata.
 
-1. Szerepkör alapú hozzáférés-szabályozás Azure-ban (RBAC). Azure szerepkörök. Entra identitás típusok.
+1. Szerepköralapú hozzáférés-szabályozás Azure-ban (RBAC). Azure szerepkörök. Entra identitástípusok.
 
 1. Azure Resource Manager (ARM) hatókörök (scope). ARM felépítése, működése.
 
